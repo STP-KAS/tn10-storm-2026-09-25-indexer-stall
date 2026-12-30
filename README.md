@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 > **Part of [tn-master](https://github.com/STP-KAS/tn-master)**, the map of every TN10 storm. Renamed on 11 Oct 2026 from `tn10-indexer-stall-2026-09`; old links redirect here.
 >
 > ← previous storm: [tn10-storm-2026-09-25-build](https://github.com/STP-KAS/tn10-storm-2026-09-25-build) | next storm: [tn10-storm-2026-09-25-r1](https://github.com/STP-KAS/tn10-storm-2026-09-25-r1) →
@@ -86,3 +90,12 @@ Did our TN10 stress test on 25–26 Sep 2026 break it? **Unproven.** The stall s
 - **Unproven:** that our test caused it. **Unproven:** any reorg on 25 Sep (none is logged on n0, but INFO logs may not show one).
   **Unverified:** kascov's 17 Sep 907-block reorg. To settle the cause we would need the indexer operator's logs from about 19:55Z.
   Time correlation is not causation.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
